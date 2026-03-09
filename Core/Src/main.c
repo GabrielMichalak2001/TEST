@@ -259,6 +259,8 @@ int main(void)
 
 	  		  if(data_rx[0] == 1){
 
+
+
 	  		  //Porównanie wyliczonej i odebranej sumy CRC
 	  		  if(crc_lo == data_rx[bytes_to_read - 2] && crc_hi == data_rx[bytes_to_read - 1]){
 

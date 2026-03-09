@@ -60,8 +60,8 @@ all: main-build
 main-build: MODBUS_RELAY_SET.elf secondary-outputs
 
 # Tool invocations
-MODBUS_RELAY_SET.elf MODBUS_RELAY_SET.map: $(OBJS) $(USER_OBJS) G:\Prad\Projekty\Modbus_Relay_Set\Soft\MODBUS_RELAY_SET\STM32L073VZTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "MODBUS_RELAY_SET.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m0plus -T"G:\Prad\Projekty\Modbus_Relay_Set\Soft\MODBUS_RELAY_SET\STM32L073VZTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="MODBUS_RELAY_SET.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+MODBUS_RELAY_SET.elf MODBUS_RELAY_SET.map: $(OBJS) $(USER_OBJS) D:\Google_Drive\Prad\Projekty\Modbus_Relay_Set\Soft\MODBUS_RELAY_SET\STM32L073VZTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "MODBUS_RELAY_SET.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m0plus -T"D:\Google_Drive\Prad\Projekty\Modbus_Relay_Set\Soft\MODBUS_RELAY_SET\STM32L073VZTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="MODBUS_RELAY_SET.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
